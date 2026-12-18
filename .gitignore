@@ -1,0 +1,20 @@
+# Keep generated chains, local inputs, identities, logs and results out of Git.
+*
+!*/
+!/.gitignore
+!/*.md
+!/*.py
+!/devnet/*.py
+!/mainnet/*.py
+!/mainnet/README.md
+!/suites/*/*.py
+!/suites/*/README.md
+!/suites/signed/sdk.mjs
+!/suites/signed/package.json
+**/data/
+**/sample*/
+**/__pycache__/
+**/node_modules/
+**/.venv/
+**/run-*/
+**/target/
